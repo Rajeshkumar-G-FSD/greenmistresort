@@ -1,0 +1,202 @@
+{
+  "dest-avalanche-lake": {
+    "width": 1920,
+    "height": 1441,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQBACdASoYABIAPu1mq02ppaQiMAgBMB2JZwC3uCHMgDskEeu9rTksAAD+WzAYN6Hr/75IBmFKN28cw4+uS7ZvWuKBu2x3wR1FWEIQVK8u2hXJGD2AAA=="
+  },
+  "dest-coonoor-market": {
+    "width": 1600,
+    "height": 1200,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAABwBACdASoYABIAPu1iqk2ppaQiMBgMATAdiUAW2QIdMVRhauEpk+45aSiEgAD+3NnMlr4LOTM0fnE+OM40POfNybsj7OjM0aRTx8t4Xprt8R9lX8AKJ3Uqk3OyggqNb52l1rzTaS7ZkBKTG1ex+vZn/UIeRhic7OCgUaTPQAA="
+  },
+  "dest-coonoor-railway-station": {
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwBACdASoYABIAPu1qq08ppiOiMBgIATAdiWMAtOgNrP782HC7ntZw9hd3C9fRZGAA/Kc5Dyvtbi/zAmqeCU2r0sAJCNSfpTx+Qcdord3mrn/lIzFes8Fsd1WhFrIgKuB+WmHm13ZZR1+zCBBQAAAA"
+  },
+  "dest-doddabetta-peak": {
+    "width": 1600,
+    "height": 900,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACQAwCdASoYAA0APu1oqk6ppiQiMAgBMB2JaACdACHWfVgQRLZgAP6yEaDDLUw5bUqjfGvzJHwfvq7Ud7nJPahuEG7VpaiNP4FS6Jvzn1+gAA=="
+  },
+  "dest-emerald-lake": {
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdMoACodxed96+04ZAAP7NV4M2VoMysNpmfF7onz5Liqj0SrdLh8PLB6Xi0gEwn4ugcuzvmuSdH1eI1g3NdEG4iBhrqpqvWILm0TD9CLzCad7ltA+k8u7w87wZUcZXUVHwAAA="
+  },
+  "dest-nilgiri-mountain-railway": {
+    "width": 1920,
+    "height": 1233,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQBACdASoYAA8APu1orU2ppqSiMAgBMB2JQBOmUABqq+T3gyU60GU0LLbAAOH8XSkC0MHFmyZ/ChAPSvQAwxqfO+e5xiuYQITdyEgKpfaVZ0dUFNORoovl26h9uqVqQAA="
+  },
+  "dest-ooty-lake": {
+    "width": 1920,
+    "height": 1272,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYABAAPu1krU6ppaSiMAgBMB2JZQC2yB6HTfm0Rq5p9bg/lAD+7Z7FCufbX2fBXdcFob+z9Sl2HpJrt7wxZOKgUftb5P0PCaHkoGl8e5GVrKAx9iv5jmEmVUAAAA=="
+  },
+  "dest-ooty-rose-garden": {
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABwBQCdASoYABIAPu1mpk2ppaMiMBgMATAdiUAVhlBnhASEscx8fJy3AWW/WbqHkIP0cY6gAP7oz1eKk0d5hMX/I1FqpNEVEiabst36SOULws+Ij6xxDcEZ8PdNu802fiNITXQwz5kQLVocdvSxsLdU5yXuPP7THQAAAA=="
+  },
+  "dest-pykara-falls": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoYAA4APu1kqk2ppaQiMAgBMB2JQBadBDs03OSoxFMOacgA+OViZAGufukp14fix348Cvr4u0HffzGMDeM8S6nw2DidBGn3HHI4vkHjXKAAAA=="
+  },
+  "dest-pykara": {
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwBACdASoYABIAPu1kqU4ppaOiMAgBMB2JQBOl8dA6IrlXRnmyyM99be3fyUPgxwAA/eOvq5JUv0PV8tNCIqudZAvJ/o+2bS086oPCRyT66F/lkaOEz+1399Hxxf23CKJwUrhqW/DOVDHpC9XqWbgAAAA="
+  },
+  "dest-upper-bhavani": {
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoYABAAPu1iqk2ppaQiMAgBMB2JQBYdjMIjKROv5axf02AA/uXrbBs/y8Y5hj6VHpQqTTWrUIQTEPG1Hc6m2iy1qfgTC0zhHGFHp4d3jVJdoKMwhBcAAA=="
+  },
+  "dest-wenlock-downs": {
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JYgCdACHKIoRObe8GdvSAAP5mtgKZKBfgpgME0U2xDAXjsLYUNMqAb3Y/V8sVuJnLiCODo7E8ilMcxuU8bBUAAAA="
+  },
+  "greenmist-courtyard": {
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoYAA4APu1mqk4ppaOiMAgBMB2JQBOmUAAnfUbeH/4KIQAAyiZTDqqBREMBTJslBSiV4EV8Gga/Gv6BTrf/IKCh4nH97ks8NiHKfs0rmmmmaX+UL1pwcU1b+rZgAA=="
+  },
+  "greenmist-entrance": {
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwBACdASoYAA4APu1kqU4ppaOiMAgBMB2JYgCdIDZCMMaWnYLcfq49tqfzwAD+jQ5aP52xZzwNGrV6zA9N7jrNqBNTizcuyy0KtiUKJ/wjm+/UkbnHnox6jSETLLsgVoP3wAAA"
+  },
+  "greenmist-kitchen": {
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdMoR4GB4AyMy4yaozluOwAP2Yg1RcfYXlyDF8Jjg5u1Kshpjb2K4DY88Swt0kz90etRde1vqdbt+asUYlLzdTGlE2CyOz59KtkmEYlZCljq0mRYjfBFwIapim0AA="
+  },
+  "greenmist-living-room": {
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYAA4APu1Ct1apoqakGAEwHYlAF+cD0qbCfsJ1oeCh0wAA4iOV/B5s3B5mVDzDJN6MHdolGhE4ro7vNP+dS0p17n4+3+h6uDcvQykWujYA4WWAAAA="
+  },
+  "greenmist-purple-bedroom": {
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoYAA4APu1mqk4ppaOiMAgBMB2JbACdACGGRfWBYLydngAA/hAu5yGiCLjHsPDTUk5mAl/uFinqu/15DiH68rhiRF0u7JKzJuZKuM3lxBSQRtCkM+a6COwAAAA="
+  },
+  "greenmist-rose-bedroom": {
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYgCdABh5C+J8unrTZVJ0AAD84iayJc9zIRguxBk3saoFe2lAxbKpVQKy33hJgzFlAMYvdTm3TzvMXVykEGAvyUjqAM66iEtMyNi+9ZCztVNTPCoAAA=="
+  },
+  "greenmist-tea-estate-view": {
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQBACdASoYAA4APu1iqU2ppaQiMAgBMB2JaACdMoAC262V9+bgCG3y8dUwAPHGTtrsLIenLNh0UBocNy0Nvk3SED5NDZeQRnSjrIBfHmkVdJIXhFWAdvEpbFV+GPzAaAA="
+  },
+  "greenmist-veranda": {
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      960,
+      1600
+    ],
+    "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoYAA4APu1krU6ppaSiMAgBMB2JYwCsAA8INX560jqwhAAA/j+d433Q1W7QP3XEVIJpxl62pP9nLEvaA9dRkV74YG+xg0ZvsrvPesT8m32JCC+N+3+hpuNQNdK0AA=="
+  }
+}
